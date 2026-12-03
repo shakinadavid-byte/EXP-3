@@ -1,4 +1,4 @@
-<img width="1600" height="1434" alt="image" src="https://github.com/user-attachments/assets/6bf30342-1a4b-4107-b57f-b089b2dae47e" />## EXPERIMENT NO. 3 – STAIRCASE WIRING
+## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
 | **Name:SHAKINA D** | | **Reg. No.:212225100049** | |
 
